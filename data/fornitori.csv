@@ -1,0 +1,301 @@
+id_fornitore,nome_fornitore,categoria,zona
+1,Shadow Store,Servizi per collezionisti TCG,Siracusa
+2,Galaxy Empire,Manga,Catania
+3,Golden Realm,Tornei ed eventi TCG,Palermo
+4,Obsidian Station,Tornei ed eventi TCG,Catania
+5,Emerald Comics,Manga,Catania
+6,Pixel Store,Tornei ed eventi TCG,Siracusa
+7,Moon Comics,Tornei ed eventi TCG,Catania
+8,Eternal Arena,Manga,Ragusa
+9,Cosmic Vault,Servizi per collezionisti TCG,Catania
+10,Phantom Comics,Manga,Ragusa
+11,Moon TCG,Servizi per collezionisti TCG,Ragusa
+12,Phantom Realm,Servizi per collezionisti TCG,Siracusa
+13,Star Collectibles,Servizi per collezionisti TCG,Palermo
+14,Shadow Realm,Figure da collezione,Palermo
+15,Moon Station,Manga,Catania
+16,Star Vault,Figure da collezione,Messina
+17,Legend Cards,Manga,Siracusa
+18,Phantom TCG,Servizi per collezionisti TCG,Palermo
+19,Dragon Manga,Manga,Catania
+20,Dragon World,Manga,Messina
+21,Magic Shop,Servizi per collezionisti TCG,Siracusa
+22,Astral Club,Figure da collezione,Messina
+23,Nexus Palace,Servizi per collezionisti TCG,Catania
+24,Galaxy Palace,Figure da collezione,Siracusa
+25,Phoenix Corner,Figure da collezione,Messina
+26,Crystal Empire,Tornei ed eventi TCG,Ragusa
+27,Phantom Hub,Figure da collezione,Catania
+28,Royal Store,Tornei ed eventi TCG,Ragusa
+29,Cosmic Station,Tornei ed eventi TCG,Siracusa
+30,Cosmic Palace,Manga,Ragusa
+31,Golden Corner,Servizi per collezionisti TCG,Siracusa
+32,Phoenix Manga,Tornei ed eventi TCG,Messina
+33,Titan TCG,Tornei ed eventi TCG,Ragusa
+34,Silver Station,Figure da collezione,Palermo
+35,Royal Empire,Figure da collezione,Messina
+36,Omega Zone,Figure da collezione,Palermo
+37,Galaxy Zone,Servizi per collezionisti TCG,Ragusa
+38,Crimson Corner,Manga,Catania
+39,Titan Hub,Manga,Siracusa
+40,Dragon Club,Servizi per collezionisti TCG,Catania
+41,Infinity Zone,Figure da collezione,Palermo
+42,Star Universe,Manga,Palermo
+43,Moon Empire,Figure da collezione,Ragusa
+44,Astral Shop,Tornei ed eventi TCG,Palermo
+45,Mystic Palace,Tornei ed eventi TCG,Siracusa
+46,Emerald Kingdom,Servizi per collezionisti TCG,Catania
+47,Magic Zone,Figure da collezione,Palermo
+48,Dragon Arena,Figure da collezione,Palermo
+49,Crystal Palace,Servizi per collezionisti TCG,Ragusa
+50,Silver Palace,Figure da collezione,Palermo
+51,Phantom Station,Servizi per collezionisti TCG,Ragusa
+52,Mystic Comics,Manga,Palermo
+53,Crystal TCG,Figure da collezione,Ragusa
+54,Phantom Empire,Figure da collezione,Catania
+55,Dragon Vault,Manga,Catania
+56,Titan Kingdom,Servizi per collezionisti TCG,Ragusa
+57,Shadow Collectibles,Servizi per collezionisti TCG,Siracusa
+58,Nexus Collectibles,Servizi per collezionisti TCG,Palermo
+59,Silver Kingdom,Figure da collezione,Messina
+60,Infinity Corner,Manga,Catania
+61,Galaxy Comics,Manga,Siracusa
+62,Moon Zone,Tornei ed eventi TCG,Palermo
+63,Crystal Club,Tornei ed eventi TCG,Catania
+64,Shadow Corner,Servizi per collezionisti TCG,Siracusa
+65,Golden Cards,Servizi per collezionisti TCG,Messina
+66,Dragon Palace,Figure da collezione,Messina
+67,Moon Cards,Manga,Ragusa
+68,Phantom Palace,Servizi per collezionisti TCG,Messina
+69,Obsidian TCG,Servizi per collezionisti TCG,Siracusa
+70,Phoenix Station,Manga,Messina
+71,Royal Palace,Figure da collezione,Catania
+72,Cosmic Manga,Manga,Messina
+73,Cosmic Hub,Figure da collezione,Palermo
+74,Golden Store,Servizi per collezionisti TCG,Siracusa
+75,Phantom Arena,Manga,Palermo
+76,Emerald Universe,Manga,Palermo
+77,Royal Hub,Figure da collezione,Ragusa
+78,Royal Vault,Tornei ed eventi TCG,Palermo
+79,Nexus Club,Servizi per collezionisti TCG,Catania
+80,Silver Realm,Servizi per collezionisti TCG,Siracusa
+81,Phoenix Universe,Manga,Catania
+82,Crystal Collectibles,Servizi per collezionisti TCG,Ragusa
+83,Nexus Hub,Servizi per collezionisti TCG,Palermo
+84,Obsidian Shop,Tornei ed eventi TCG,Siracusa
+85,Phantom Club,Tornei ed eventi TCG,Messina
+86,Magic Station,Servizi per collezionisti TCG,Catania
+87,Cosmic Collectibles,Figure da collezione,Messina
+88,Infinity Empire,Manga,Messina
+89,Astral Empire,Tornei ed eventi TCG,Catania
+90,Star Empire,Servizi per collezionisti TCG,Catania
+91,Galaxy Shop,Figure da collezione,Messina
+92,Pixel Shop,Servizi per collezionisti TCG,Messina
+93,Magic Hub,Figure da collezione,Palermo
+94,Titan Arena,Tornei ed eventi TCG,Catania
+95,Moon Universe,Servizi per collezionisti TCG,Siracusa
+96,Magic Club,Tornei ed eventi TCG,Palermo
+97,Infinity Collectibles,Tornei ed eventi TCG,Siracusa
+98,Eternal Station,Figure da collezione,Palermo
+99,Phantom Store,Figure da collezione,Messina
+100,Legend Universe,Manga,Siracusa
+101,Dragon Realm,Figure da collezione,Siracusa
+102,Mystic World,Manga,Catania
+103,Shadow Manga,Manga,Ragusa
+104,Silver World,Figure da collezione,Siracusa
+105,Silver Hub,Manga,Siracusa
+106,Moon Realm,Figure da collezione,Messina
+107,Obsidian Manga,Figure da collezione,Messina
+108,Moon Arena,Figure da collezione,Palermo
+109,Astral Corner,Tornei ed eventi TCG,Messina
+110,Nexus Manga,Servizi per collezionisti TCG,Siracusa
+111,Crimson Hub,Manga,Catania
+112,Royal TCG,Figure da collezione,Palermo
+113,Star World,Manga,Ragusa
+114,Cosmic Realm,Figure da collezione,Catania
+115,Nexus Kingdom,Figure da collezione,Messina
+116,Crimson Arena,Manga,Catania
+117,Infinity TCG,Manga,Palermo
+118,Nexus Store,Manga,Palermo
+119,Crimson Station,Figure da collezione,Siracusa
+120,Mystic Club,Tornei ed eventi TCG,Palermo
+121,Shadow Kingdom,Tornei ed eventi TCG,Siracusa
+122,Golden Collectibles,Figure da collezione,Messina
+123,Shadow World,Manga,Messina
+124,Emerald Cards,Manga,Messina
+125,Infinity Station,Servizi per collezionisti TCG,Ragusa
+126,Infinity Vault,Manga,Siracusa
+127,Infinity Club,Servizi per collezionisti TCG,Catania
+128,Crimson Comics,Tornei ed eventi TCG,Catania
+129,Pixel Universe,Manga,Messina
+130,Legend Comics,Figure da collezione,Messina
+131,Mystic Kingdom,Tornei ed eventi TCG,Ragusa
+132,Shadow Hub,Servizi per collezionisti TCG,Siracusa
+133,Phoenix Realm,Figure da collezione,Messina
+134,Shadow Shop,Servizi per collezionisti TCG,Messina
+135,Astral Universe,Servizi per collezionisti TCG,Catania
+136,Magic Arena,Manga,Catania
+137,Royal Club,Tornei ed eventi TCG,Catania
+138,Golden Shop,Servizi per collezionisti TCG,Siracusa
+139,Dragon Station,Manga,Ragusa
+140,Golden Hub,Figure da collezione,Ragusa
+141,Star Hub,Servizi per collezionisti TCG,Ragusa
+142,Eternal Store,Tornei ed eventi TCG,Messina
+143,Legend TCG,Manga,Siracusa
+144,Astral TCG,Manga,Siracusa
+145,Shadow TCG,Servizi per collezionisti TCG,Messina
+146,Crimson Collectibles,Figure da collezione,Messina
+147,Obsidian Cards,Manga,Siracusa
+148,Eternal Cards,Manga,Messina
+149,Royal Kingdom,Manga,Siracusa
+150,Moon Palace,Tornei ed eventi TCG,Ragusa
+151,Magic Kingdom,Servizi per collezionisti TCG,Siracusa
+152,Golden Manga,Figure da collezione,Ragusa
+153,Legend Hub,Figure da collezione,Palermo
+154,Silver Vault,Figure da collezione,Siracusa
+155,Omega Universe,Manga,Siracusa
+156,Nexus World,Manga,Palermo
+157,Royal Arena,Manga,Catania
+158,Titan Store,Tornei ed eventi TCG,Catania
+159,Golden Universe,Servizi per collezionisti TCG,Ragusa
+160,Moon World,Tornei ed eventi TCG,Palermo
+161,Phoenix Shop,Servizi per collezionisti TCG,Messina
+162,Pixel World,Servizi per collezionisti TCG,Siracusa
+163,Phoenix Hub,Tornei ed eventi TCG,Palermo
+164,Legend Kingdom,Figure da collezione,Siracusa
+165,Pixel Zone,Manga,Messina
+166,Astral Cards,Figure da collezione,Messina
+167,Obsidian Universe,Manga,Siracusa
+168,Legend World,Figure da collezione,Palermo
+169,Silver Club,Servizi per collezionisti TCG,Ragusa
+170,Galaxy Manga,Manga,Catania
+171,Golden TCG,Tornei ed eventi TCG,Catania
+172,Infinity Realm,Figure da collezione,Messina
+173,Eternal Comics,Servizi per collezionisti TCG,Siracusa
+174,Eternal Club,Tornei ed eventi TCG,Messina
+175,Obsidian Realm,Manga,Siracusa
+176,Phoenix Comics,Servizi per collezionisti TCG,Catania
+177,Legend Shop,Manga,Siracusa
+178,Crystal Arena,Servizi per collezionisti TCG,Ragusa
+179,Star Shop,Servizi per collezionisti TCG,Messina
+180,Obsidian Corner,Servizi per collezionisti TCG,Catania
+181,Dragon Empire,Manga,Messina
+182,Cosmic Zone,Manga,Siracusa
+183,Magic World,Servizi per collezionisti TCG,Catania
+184,Crystal Station,Manga,Palermo
+185,Omega Realm,Figure da collezione,Palermo
+186,Crimson World,Manga,Palermo
+187,Galaxy Station,Figure da collezione,Palermo
+188,Phantom Collectibles,Servizi per collezionisti TCG,Ragusa
+189,Eternal Manga,Servizi per collezionisti TCG,Palermo
+190,Moon Store,Tornei ed eventi TCG,Palermo
+191,Pixel Club,Servizi per collezionisti TCG,Ragusa
+192,Emerald Collectibles,Manga,Ragusa
+193,Star Realm,Figure da collezione,Catania
+194,Crimson Manga,Manga,Palermo
+195,Pixel Manga,Servizi per collezionisti TCG,Ragusa
+196,Crimson Zone,Tornei ed eventi TCG,Ragusa
+197,Dragon Comics,Tornei ed eventi TCG,Ragusa
+198,Magic Corner,Tornei ed eventi TCG,Messina
+199,Crystal Store,Servizi per collezionisti TCG,Messina
+200,Dragon Kingdom,Figure da collezione,Messina
+201,Legend Corner,Servizi per collezionisti TCG,Ragusa
+202,Infinity Hub,Figure da collezione,Messina
+203,Omega Empire,Servizi per collezionisti TCG,Catania
+204,Galaxy Corner,Tornei ed eventi TCG,Palermo
+205,Legend Arena,Figure da collezione,Siracusa
+206,Galaxy World,Figure da collezione,Palermo
+207,Crystal Vault,Manga,Messina
+208,Crystal Zone,Tornei ed eventi TCG,Palermo
+209,Crystal Kingdom,Tornei ed eventi TCG,Palermo
+210,Mystic Zone,Servizi per collezionisti TCG,Palermo
+211,Galaxy TCG,Figure da collezione,Catania
+212,Nexus Vault,Tornei ed eventi TCG,Palermo
+213,Eternal Universe,Manga,Messina
+214,Crimson Cards,Manga,Messina
+215,Titan Zone,Servizi per collezionisti TCG,Messina
+216,Nexus Arena,Manga,Messina
+217,Eternal Kingdom,Servizi per collezionisti TCG,Ragusa
+218,Crystal Cards,Servizi per collezionisti TCG,Ragusa
+219,Obsidian Empire,Servizi per collezionisti TCG,Ragusa
+220,Royal Shop,Figure da collezione,Ragusa
+221,Pixel Corner,Tornei ed eventi TCG,Messina
+222,Star Corner,Servizi per collezionisti TCG,Siracusa
+223,Nexus Station,Manga,Catania
+224,Galaxy Collectibles,Figure da collezione,Ragusa
+225,Moon Kingdom,Manga,Ragusa
+226,Cosmic Kingdom,Figure da collezione,Messina
+227,Shadow Comics,Manga,Siracusa
+228,Omega Vault,Servizi per collezionisti TCG,Messina
+229,Shadow Empire,Manga,Ragusa
+230,Magic Realm,Servizi per collezionisti TCG,Ragusa
+231,Cosmic TCG,Tornei ed eventi TCG,Palermo
+232,Phoenix TCG,Manga,Palermo
+233,Obsidian Comics,Manga,Ragusa
+234,Emerald Palace,Tornei ed eventi TCG,Catania
+235,Dragon Store,Tornei ed eventi TCG,Messina
+236,Omega Hub,Manga,Messina
+237,Titan Club,Tornei ed eventi TCG,Catania
+238,Phoenix Kingdom,Tornei ed eventi TCG,Siracusa
+239,Nexus Shop,Servizi per collezionisti TCG,Catania
+240,Royal Corner,Figure da collezione,Siracusa
+241,Astral Vault,Figure da collezione,Catania
+242,Emerald TCG,Servizi per collezionisti TCG,Siracusa
+243,Infinity Cards,Figure da collezione,Siracusa
+244,Astral Zone,Tornei ed eventi TCG,Messina
+245,Silver Cards,Figure da collezione,Ragusa
+246,Shadow Palace,Tornei ed eventi TCG,Catania
+247,Phoenix Palace,Figure da collezione,Messina
+248,Omega Arena,Servizi per collezionisti TCG,Catania
+249,Magic Comics,Tornei ed eventi TCG,Siracusa
+250,Titan Vault,Manga,Catania
+251,Crystal Corner,Servizi per collezionisti TCG,Palermo
+252,Phantom Shop,Tornei ed eventi TCG,Palermo
+253,Legend Zone,Servizi per collezionisti TCG,Messina
+254,Eternal Palace,Manga,Messina
+255,Pixel Cards,Tornei ed eventi TCG,Ragusa
+256,Moon Corner,Manga,Ragusa
+257,Moon Collectibles,Figure da collezione,Messina
+258,Pixel Hub,Manga,Siracusa
+259,Emerald Store,Figure da collezione,Catania
+260,Legend Palace,Tornei ed eventi TCG,Catania
+261,Pixel Realm,Manga,Messina
+262,Dragon Corner,Figure da collezione,Siracusa
+263,Legend Vault,Manga,Ragusa
+264,Pixel Kingdom,Manga,Messina
+265,Astral Collectibles,Tornei ed eventi TCG,Ragusa
+266,Omega TCG,Tornei ed eventi TCG,Palermo
+267,Golden Station,Servizi per collezionisti TCG,Messina
+268,Star Station,Manga,Messina
+269,Emerald World,Tornei ed eventi TCG,Palermo
+270,Infinity Palace,Tornei ed eventi TCG,Catania
+271,Pixel Palace,Manga,Ragusa
+272,Legend Empire,Figure da collezione,Siracusa
+273,Magic Empire,Servizi per collezionisti TCG,Palermo
+274,Pixel TCG,Manga,Siracusa
+275,Nexus Zone,Figure da collezione,Messina
+276,Dragon Universe,Tornei ed eventi TCG,Catania
+277,Crimson Shop,Manga,Siracusa
+278,Golden Zone,Servizi per collezionisti TCG,Catania
+279,Golden Comics,Servizi per collezionisti TCG,Catania
+280,Mystic Arena,Figure da collezione,Ragusa
+281,Shadow Vault,Figure da collezione,Ragusa
+282,Astral Hub,Tornei ed eventi TCG,Palermo
+283,Silver TCG,Figure da collezione,Ragusa
+284,Omega Palace,Servizi per collezionisti TCG,Catania
+285,Cosmic World,Tornei ed eventi TCG,Palermo
+286,Phoenix World,Tornei ed eventi TCG,Messina
+287,Eternal Empire,Tornei ed eventi TCG,Palermo
+288,Star Club,Manga,Palermo
+289,Silver Manga,Tornei ed eventi TCG,Catania
+290,Moon Club,Manga,Catania
+291,Titan Collectibles,Figure da collezione,Palermo
+292,Galaxy Hub,Servizi per collezionisti TCG,Messina
+293,Titan World,Manga,Siracusa
+294,Cosmic Empire,Manga,Catania
+295,Royal World,Figure da collezione,Catania
+296,Titan Shop,Figure da collezione,Ragusa
+297,Crimson TCG,Figure da collezione,Siracusa
+298,Phantom Kingdom,Manga,Ragusa
+299,Infinity Comics,Manga,Catania
+300,Magic Cards,Figure da collezione,Ragusa
