@@ -55,6 +55,9 @@ Le principali attività realizzate sono:
 | Plotly | 7.2.0 | Visualizzazione dei dati |
 | Visual Studio Code | - | Ambiente di sviluppo |
 | Git | - | Controllo delle versioni |
+| GitHub | - | Repository pubblico del progetto |
+| Streamlit Community Cloud | - | Pubblicazione online della dashboard |
+| diagrams.net (draw.io) | - | Rappresentazione dello schema a stella |
 | CSV | - | Formato dei dati sorgente |
 | CSS | - | Personalizzazione grafica |
 
@@ -108,10 +111,18 @@ Il database utilizza chiavi primarie, chiavi esterne
 e vincoli di integrità per garantire la coerenza
 delle informazioni.
 
+### Rappresentazione dello schema a stella
+
+Il diagramma dello schema a stella è disponibile
+nella cartella docs, sia in formato modificabile
+(draw.io) sia in formato PNG.
+
+![Schema a stella di HexyXI Hub](docs/HexyXI-Hub-Star-Schema.png)
+
 ## 6. Struttura del progetto
 
 ```text
-PW21-UniPegaso/
+HexyXI-Hub/
 |
 |-- .streamlit/
 |   |-- config.toml
@@ -142,6 +153,8 @@ PW21-UniPegaso/
 |   |-- analisi.sql
 |
 |-- docs/
+|   |-- HexyXI-Hub-Star-Schema.drawio
+|   |-- HexyXI-Hub-Star-Schema.png
 |
 |-- dashboard.py
 |-- main.py
@@ -281,6 +294,18 @@ gli indicatori e le visualizzazioni.
 - Distribuzione geografica degli incassi;
 - Distribuzione delle richieste per categoria;
 - Classifica dei cinque fornitori con maggiori incassi.
+
+### Consultazione online
+
+La dashboard è disponibile anche attraverso
+Streamlit Community Cloud, senza necessità
+di installare Python o le librerie sul proprio computer.
+
+- [Dashboard interattiva HexyXI Hub](https://hexyxi-dashboard.streamlit.app/)
+- [Repository GitHub del progetto](https://github.com/HexyXI/HexyXI-Hub)
+
+In caso di inattività prolungata, l'applicazione
+online potrebbe richiedere un breve tempo di riavvio.
 
 ## 10. Indicatori chiave di prestazione (KPI)
 
